@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+
+# Competition data & large outputs (do not push to GitHub)
+/data/*
+!/data/.gitkeep
+output/
+outputs/
+test/
+*.zip
+*.pt
+*.pth
+*.ckpt
+*submission*.csv

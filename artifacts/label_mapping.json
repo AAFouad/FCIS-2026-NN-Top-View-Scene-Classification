@@ -1,0 +1,41 @@
+{
+  "class_names": [
+    "baseball_field",
+    "beach",
+    "dense_residential",
+    "farmland",
+    "forest",
+    "harbor",
+    "medium_residential",
+    "parking_lot",
+    "river",
+    "sparse_residential",
+    "storage_tanks"
+  ],
+  "class_to_idx": {
+    "baseball_field": 0,
+    "beach": 1,
+    "dense_residential": 2,
+    "farmland": 3,
+    "forest": 4,
+    "harbor": 5,
+    "medium_residential": 6,
+    "parking_lot": 7,
+    "river": 8,
+    "sparse_residential": 9,
+    "storage_tanks": 10
+  },
+  "idx_to_class": {
+    "0": "baseball_field",
+    "1": "beach",
+    "2": "dense_residential",
+    "3": "farmland",
+    "4": "forest",
+    "5": "harbor",
+    "6": "medium_residential",
+    "7": "parking_lot",
+    "8": "river",
+    "9": "sparse_residential",
+    "10": "storage_tanks"
+  }
+}

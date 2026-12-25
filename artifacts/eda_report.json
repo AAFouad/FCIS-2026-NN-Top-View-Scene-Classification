@@ -1,0 +1,147 @@
+{
+  "n_train": 11476,
+  "n_test": 1100,
+  "class_counts": {
+    "baseball_field": 919,
+    "beach": 1099,
+    "dense_residential": 1109,
+    "farmland": 1070,
+    "forest": 950,
+    "harbor": 1079,
+    "medium_residential": 990,
+    "parking_lot": 1090,
+    "river": 1110,
+    "sparse_residential": 1000,
+    "storage_tanks": 1060
+  },
+  "train_info": {
+    "total": 11476,
+    "missing": 0,
+    "corrupt": 0,
+    "modes": {
+      "RGB": 11476
+    },
+    "resolutions": {
+      "256x256": 11476
+    },
+    "file_size_kb": {
+      "min": 6.66,
+      "median": 21.25,
+      "max": 42.12
+    },
+    "near_grayscale_count": 537,
+    "near_grayscale_sample": [
+      "000cd21a65a7",
+      "004fe610299a",
+      "007d3d37b5b4",
+      "00bae133babf",
+      "01218ca83d11",
+      "01c0d4460176",
+      "022456cb3e98",
+      "031831eba720",
+      "033057449ae4",
+      "03908f5a7312"
+    ],
+    "brightness_mean": 0.3649,
+    "contrast_mean": 0.1428
+  },
+  "test_info": {
+    "total": 1100,
+    "missing": 0,
+    "corrupt": 0,
+    "modes": {
+      "RGB": 1100
+    },
+    "resolutions": {
+      "256x256": 1100
+    },
+    "file_size_kb": {
+      "min": 7.0,
+      "median": 21.48,
+      "max": 41.14
+    },
+    "near_grayscale_count": 50,
+    "near_grayscale_sample": [
+      "002b6e26bc8f",
+      "011bb3488981",
+      "02b622e9808e",
+      "060fc65e9011",
+      "0ac33b9c37e6",
+      "108109b54757",
+      "117e894e91fa",
+      "147eeb2d5a39",
+      "1b96ee819ddb",
+      "2312271fe55b"
+    ],
+    "brightness_mean": 0.3654,
+    "contrast_mean": 0.1411
+  },
+  "exact_duplicate_groups": 0,
+  "near_duplicate_groups": 4,
+  "train_test_exact_overlap": 0,
+  "split_strategy": "StratifiedGroupKFold",
+  "n_splits": 5,
+  "seed": 42,
+  "fold_norm_stats": {
+    "fold_0": {
+      "mean": [
+        0.355938,
+        0.376271,
+        0.332087
+      ],
+      "std": [
+        0.201635,
+        0.185687,
+        0.184004
+      ]
+    },
+    "fold_1": {
+      "mean": [
+        0.355704,
+        0.375979,
+        0.331727
+      ],
+      "std": [
+        0.201593,
+        0.185737,
+        0.184326
+      ]
+    },
+    "fold_2": {
+      "mean": [
+        0.355569,
+        0.376083,
+        0.331595
+      ],
+      "std": [
+        0.201809,
+        0.186053,
+        0.184618
+      ]
+    },
+    "fold_3": {
+      "mean": [
+        0.35624,
+        0.376387,
+        0.331919
+      ],
+      "std": [
+        0.20225,
+        0.186086,
+        0.184859
+      ]
+    },
+    "fold_4": {
+      "mean": [
+        0.354947,
+        0.375589,
+        0.331288
+      ],
+      "std": [
+        0.201845,
+        0.185858,
+        0.184293
+      ]
+    }
+  }
+}
